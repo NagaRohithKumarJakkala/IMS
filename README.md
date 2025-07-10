@@ -120,13 +120,7 @@ git pull
   for feature:
 
 ```bash
-    git checkout -b feature/feature_name
-```
-
-for fixes:
-
-```bash
-    git checkout -b fixes/bug_name
+    git checkout -b branch_name
 ```
 
 ## Credits
